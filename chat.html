@@ -1,0 +1,303 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+
+    <title>Stitch Design</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex size-full min-h-screen flex-col bg-white group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f2f5] px-10 py-3">
+          <div class="flex items-center gap-8">
+            <div class="flex items-center gap-4 text-[#111418]">
+              <div class="size-4">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <h2 class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em]">TaskRabbit</h2>
+            </div>
+            <div class="flex items-center gap-9">
+              <a class="text-[#111418] text-sm font-medium leading-normal" href="#">Browse tasks</a>
+              <a class="text-[#111418] text-sm font-medium leading-normal" href="#">For Taskers</a>
+            </div>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <label class="flex flex-col min-w-40 !h-10 max-w-64">
+              <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                <div
+                  class="text-[#60758a] flex border-none bg-[#f0f2f5] items-center justify-center pl-4 rounded-l-lg border-r-0"
+                  data-icon="MagnifyingGlass"
+                  data-size="24px"
+                  data-weight="regular"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+                    ></path>
+                  </svg>
+                </div>
+                <input
+                  placeholder="Search"
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] focus:outline-0 focus:ring-0 border-none bg-[#f0f2f5] focus:border-none h-full placeholder:text-[#60758a] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                  value=""
+                />
+              </div>
+            </label>
+            <button
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f2f5] text-[#111418] gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+            >
+              <div class="text-[#111418]" data-icon="Bell" data-size="20px" data-weight="regular">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                  <path
+                    d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"
+                  ></path>
+                </svg>
+              </div>
+            </button>
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7xCmlQWom0f5uyb3oeziFgX1qHwgzY6vbdTnGPId6EfDXNJg_Mkz8at0LXSTJw3gITcuRJfYtX9ZBlil8rj1k4H0wyh9qsjlPdIFVrAW6n0Q9ZSHivYeHKryqDeESSjvEkCeSeORzP1uIr-t3f4GIRmFEhlLIVXRX7GknweX8P11Cfbn5XBwLJ5lZY81WV-D4_unjvvdfoI0GRwf-gz1e4H4Tt9QeiK6IQYDTKfKUwFYQ9CKVRB_3JYokeLBFmGSGk8hkYFt_NKeF");'
+            ></div>
+          </div>
+        </header>
+        <div class="gap-1 px-6 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[920px] flex-1">
+            <div class="flex flex-wrap justify-between gap-3 p-4"><p class="text-[#111418] tracking-light text-[32px] font-bold leading-tight min-w-72">Cleaning</p></div>
+            <div class="flex items-end gap-3 p-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMkHt5H0Mmr5psUFQ9Dr_hK2UINP0u5pcP2BDeaORQ1GnvZi06l9hudqeL_LcnQAJcHDFzvANbnPuU0vYDJzA97k4qQyHvnNcCLxradbgQdmycB1fWpqT3UAokIB4b6q_dZPRwvbTS-vaFsUSm7Ec9NUDvK_qcOJqpSRabtfksXGOHXGm_IfpEte9Mi32Vg9abiC-YHD_YGS41niPDFZUjbjdcxIDkm_nLfLSKSpOYFCeNMd0ujeW6TIwMj1g_y7WObZ9FScoAya1h");'
+              ></div>
+              <div class="flex flex-1 flex-col gap-1 items-start">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px]">Sarah</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#f0f2f5] text-[#111418]">
+                  Hi Alex, I'm looking for someone to clean my apartment this weekend. Are you available?
+                </p>
+              </div>
+            </div>
+            <div class="flex items-end gap-3 p-4 justify-end">
+              <div class="flex flex-1 flex-col gap-1 items-end">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px] text-right">Alex</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#0d80f2] text-white">
+                  Hi Sarah, yes I am available. What day and time are you thinking?
+                </p>
+              </div>
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcFb3VUA0FjR8_K1knyjXgd6QQKXuCxicYJFxuV-6CXWqPcvi7kOB4OyQHTmLJNowLblaedvRBzx-kPhBL5Fo8JjJ7WJz3WF-s0LGS5Sx3r9M0Zg_VqggI9IOHjdWXCXMtrLcM65IwjxWYy2pAS85vP-_yUUlq2bQ3St_nxBESoqd3CzhFJpjt7MzoSqJPfQv5e9aNAv3J6lL7YUs_C91IPaQ48Hz4TL504b4rYFqAjMjWJPLFjs3kRFBI-qoqpB7npeTkz-GNDzL9");'
+              ></div>
+            </div>
+            <div class="flex items-end gap-3 p-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAg6urzFFm2AAMol8Og1FUXACGHs05upx_OskLngwkvBJaBWRR2lMi5V-1LA4Qc5meZV7KlgxYISvB4K1Ww7_60Z_xBVTPeEvjGwTCmSYjsi-2MDwyL8c6GBhDkhv4fXdwQB7LW3rEst6jn1hi1ZpQaJo2jbzR5Qvawy8hXcFQ4A1Wifk-0hq88E9XyC5QTawvQSxPveeDmyHaJNsAMbX1C3A36W3B7Fw4vDbWoJZlgPDydpso91QWQRjCOgVOgbx_kqlhq7mnLPwz2");'
+              ></div>
+              <div class="flex flex-1 flex-col gap-1 items-start">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px]">Sarah</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#f0f2f5] text-[#111418]">Saturday morning, around 10 am?</p>
+              </div>
+            </div>
+            <div class="flex items-end gap-3 p-4 justify-end">
+              <div class="flex flex-1 flex-col gap-1 items-end">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px] text-right">Alex</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#0d80f2] text-white">
+                  Saturday at 10 am works for me. How big is your apartment?
+                </p>
+              </div>
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAG7SpDyX06xcdvkVCxcE0g6bKsyqTESPij70sW5chOPEc26fM7vFxqv3o1TkZqPZS9wo32odxggrZbH5b0MH2_s40Sfa-QkCDMjBdGvGVXZihrCkjsiroIz8mTRbgBqzflP3UhqnFO6B6TowMBCpsKVVXmhPBpYQP53RQJ7bOeS3bdS58g1CgAuCi3BiQTpeiD6aw6mwfSiSrh1enIV87h0RzYMaVCARQE_JKYetAa32SoX5g77wiDIIShGiFryHeeeEP4vO2GZzbk");'
+              ></div>
+            </div>
+            <div class="flex items-end gap-3 p-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCqMMs_fdbJzxzlA4V6jJHyhBUrXLg127GF9L_wTikTnFotczKZ-DJYtCPY-4peE_qFbAkQ2-HeKnfyUPRwdQ0qHNrQeYoc8Hq4I9YAOWoXN8fSm-KbTZo031dhE2F_MfGpseKVe-V1BTfINLxmJR1kyKpTFOdZvL5rMr8rzcXwdctereZM0OLN8WWSkXfTgLa2lRPdOO4FzgyT6dlts-9Ruig_3xt1vOpQtZOiFrVOw7idYCz3JuUlTLvOAHfrkMr9XPQQ0vwOPeWm");'
+              ></div>
+              <div class="flex flex-1 flex-col gap-1 items-start">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px]">Sarah</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#f0f2f5] text-[#111418]">
+                  It's a two-bedroom apartment, about 1000 sq ft.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-end gap-3 p-4 justify-end">
+              <div class="flex flex-1 flex-col gap-1 items-end">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px] text-right">Alex</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#0d80f2] text-white">
+                  Okay, for a two-bedroom apartment, my rate is $150 for a standard cleaning. Does that work for you?
+                </p>
+              </div>
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKkRxcpPGNlhYTPWuVv4ca4p7mW8vtmGPAlMXZeQdBU5nhrgydutuCEMFVK7ZrimH8mMMf7C8nZ9LfMvdqOEs2ClER1wlHrtWBcMl1dZHGCoOnhtnxKr4d-9P4aoRokNC3mqNfOGy3ysjs8W74VeJQjXCueM3PO9jiKIpbmHkDDxRGSUx4TfOJlTfi6TM9aXum1LQ3iGhjV5JshWOjp3xzn0A0no26ZGuSOInTji5vxyKT6rW8wPoWKtSVipdarXuAqeXmI21zH6ir");'
+              ></div>
+            </div>
+            <div class="flex items-end gap-3 p-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCE19bHLnGMZ3U-8K78lQLtFZt56VMUfmO3aDBNx75DlwPGoge6nK7P4YxWGEQfayRbUviABSlp8hkxw2VzV2GMupZGUH7jDuSqzbkiw1sF0zkB-rixpcjQrpzIGWMTqtrEo8LCAOcCAD3xggHlY3slt7MAPRZzbOb4r0zpczZBl-eeARzRe7wW7uYtqvdJMaXC-xYZxzQMfjFExG0iLeZ9fMepZz2lyq3IDJi5gaAHXDVU1ePpjW590ldAbV4el2yxlgZiUe5nSlCr");'
+              ></div>
+              <div class="flex flex-1 flex-col gap-1 items-start">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px]">Sarah</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#f0f2f5] text-[#111418]">
+                  Yes, $150 is fine. Can you bring your own cleaning supplies?
+                </p>
+              </div>
+            </div>
+            <div class="flex items-end gap-3 p-4 justify-end">
+              <div class="flex flex-1 flex-col gap-1 items-end">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px] text-right">Alex</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#0d80f2] text-white">
+                  Yes, I have all my own supplies. Do you have any specific requests or areas I should focus on?
+                </p>
+              </div>
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCO83CTKM4eRFZjr52cc26Oo3s74Mo3Fe4lkFy3dE29yZdUdmvOR0wnlfggTDv6AWC-nifAxjk4ufP9np0UY2Fx03uKfXwRp0RpmY4yKnbtaK1P585dBeh0J0iEG3CjHTMzYwFRKHqyo3CfZAjJTzqXaMi0-EMCXmf0dh8hJl6f32YeJzTuFkTF7TgUuVH0EKKFNT4q85rXqB55bgFRJY2Yop_H1zf0HC7JKmIuuPYkdIXPKxZABUqihsQtwE3vs46H_4vG0WEmVWYW");'
+              ></div>
+            </div>
+            <div class="flex items-end gap-3 p-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASHFyzgESeskDxkPwlDVLry7h-EqAeYtDaLQYNExY6Ux_zRSLeZo10bFYK8oRaBIt73ZXViemjRNgyG3IlU2KE5ks3RAB_YHqvrry2PPoK7olL9ziWEC1dDePwuaTgApW07Y7Oi_FYkKETS_AKJkZg1uk9TeTWFQFVtOH4ixVD-Vnw9c_6hoS-fmZ9HT_Y40ouqfhPMwBbOtWDSNKwLm0jmG9Q3dy7bye2yxWRw8YwNNINwtHilCgdfwMLnPWKzszBdS3g2-jZbgm8");'
+              ></div>
+              <div class="flex flex-1 flex-col gap-1 items-start">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px]">Sarah</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#f0f2f5] text-[#111418]">
+                  Just the usual cleaning, but please pay extra attention to the kitchen and bathroom. They need a good scrub.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-end gap-3 p-4 justify-end">
+              <div class="flex flex-1 flex-col gap-1 items-end">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px] text-right">Alex</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#0d80f2] text-white">
+                  Got it. Kitchen and bathroom will get extra attention. So, to confirm, cleaning service for a two-bedroom apartment on Saturday at 10 am for $150. Is that
+                  correct?
+                </p>
+              </div>
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAV2JW9heh34per28bO2yj0-6-isTQ35m1HDI4AzHvfCnLTTbYwIqLhBOu8cFWk7jX8JC3TiC_YgBtNhNJd_6EwGuUn07gz9-sKrmNsUSvorTyhlSYzCj2x_G1SGV28WJGgm-AuGxbjEt0d7IUA4ROXuig_Q4YeiSze9WZjS8TTD7pptjJXtIYRbJCz1Fg-RjVEzvKmBmt2jgvpgWLTaXBYqpadPn-Tjr0fo9HFXHb6ThAG5uW_6YPLm0F3COxHOS4NM1Fb4HZjjxwU");'
+              ></div>
+            </div>
+            <div class="flex items-end gap-3 p-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC72Nd8mE8b6b4H2clBjH8N4OZZWFF7wNGKdlgCmFCebhYqOW40k3EaugfCx1iFkxbMFGQxTkLcrHdVgSDbbbDrWV7-NLbbCBqRh6aKSHgU7PsWYWMPlNwiF6Z1MJwb6rPJT26w-uz2M6R_ILN1JmISr3Fsnlu8wgDdFibXL2DovRDJDP6gNf6n8DUBPTZf3VtqfrR4d6iP0XrqtX-_FOsg254zk473Q6wNl6YKBODERByYIlp90Gh-bwvedenlkgTxw1IYKsu1U9gp");'
+              ></div>
+              <div class="flex flex-1 flex-col gap-1 items-start">
+                <p class="text-[#60758a] text-[13px] font-normal leading-normal max-w-[360px]">Sarah</p>
+                <p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-[#f0f2f5] text-[#111418]">Yes, that's correct. Looking forward to it!</p>
+              </div>
+            </div>
+            <div class="flex items-center px-4 py-3 gap-3 @container">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBO9eK-8_EPr247QtxfbMAB-tanoHVBch2CGkY6TQC_LJ3j_IXeukR8GgHfag5OtiStT1WPJMxBWqRrn8Q1d4ryc08SSx9NMr4wFg5-HPeNiGACXSEg5eIljL9acxsm9i2MdSKnnuVcwORzmKeYcTYerRy5rUEI0riaHLszKmH_RvrWMnhpjfy2_RQ8QR7mWvOPIgL8oJ9knqi0v1JDsumYeFyklvwxmGxzqgxEDGuFk7Rx9MtA_k2RzbfqmkabqyB83c5nSPFAhnlb");'
+              ></div>
+              <label class="flex flex-col min-w-40 h-12 flex-1">
+                <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                  <input
+                    placeholder="Type a message"
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] focus:outline-0 focus:ring-0 border-none bg-[#f0f2f5] focus:border-none h-full placeholder:text-[#60758a] px-4 rounded-r-none border-r-0 pr-2 text-base font-normal leading-normal"
+                    value=""
+                  />
+                  <div class="flex border-none bg-[#f0f2f5] items-center justify-center pr-4 rounded-r-lg border-l-0 !pr-2">
+                    <div class="flex items-center gap-4 justify-end">
+                      <div class="flex items-center gap-1">
+                        <button class="flex items-center justify-center p-1.5">
+                          <div class="text-[#60758a]" data-icon="Image" data-size="20px" data-weight="regular">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                              <path
+                                d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"
+                              ></path>
+                            </svg>
+                          </div>
+                        </button>
+                        <button class="flex items-center justify-center p-1.5">
+                          <div class="text-[#60758a]" data-icon="Paperclip" data-size="20px" data-weight="regular">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                              <path
+                                d="M209.66,122.34a8,8,0,0,1,0,11.32l-82.05,82a56,56,0,0,1-79.2-79.21L147.67,35.73a40,40,0,1,1,56.61,56.55L105,193A24,24,0,1,1,71,159L154.3,74.38A8,8,0,1,1,165.7,85.6L82.39,170.31a8,8,0,1,0,11.27,11.36L192.93,81A24,24,0,1,0,159,47L59.76,147.68a40,40,0,1,0,56.53,56.62l82.06-82A8,8,0,0,1,209.66,122.34Z"
+                              ></path>
+                            </svg>
+                          </div>
+                        </button>
+                      </div>
+                      <button
+                        class="min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-4 bg-[#0d80f2] text-white text-sm font-medium leading-normal hidden @[480px]:block"
+                      >
+                        <span class="truncate">Send</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+          <div class="layout-content-container flex flex-col w-[360px]">
+            <div class="flex p-4 @container">
+              <div class="flex w-full flex-col gap-4 items-center">
+                <div class="flex gap-4 flex-col items-center">
+                  <div
+                    class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4t4kEAVRxIYkGuQV6cMX7lb18YUdFl69oV1iixqBcE7ZnAlNVrn71gcBYJBxKmyaI1rczMmVh62y8gRgzdOgjKOaKez1UGVPfrY7LiAipYmCbOmNI4YDFsLZyxdRxU5Es_M-OfwRs4peaczkwTrF5SHp9guc8G3uxYt9S6iOVLgKECfvu57O-WljVuIbR2p2pA28Ina_jQmpyiTkBl31MpbjaT3s3kylbGHtzOjAShLPAiaE2B_MYtidn7zg5vaCLRobOPJ9IlUPg");'
+                  ></div>
+                  <div class="flex flex-col items-center justify-center justify-center">
+                    <p class="text-[#111418] text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Sarah</p>
+                    <p class="text-[#60758a] text-base font-normal leading-normal text-center">Client</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h3 class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Task Details</h3>
+            <div class="p-4 grid grid-cols-[20%_1fr] gap-x-6">
+              <div class="col-span-2 grid grid-cols-subgrid border-t border-t-[#dbe0e6] py-5">
+                <p class="text-[#60758a] text-sm font-normal leading-normal">Task</p>
+                <p class="text-[#111418] text-sm font-normal leading-normal">Cleaning</p>
+              </div>
+              <div class="col-span-2 grid grid-cols-subgrid border-t border-t-[#dbe0e6] py-5">
+                <p class="text-[#60758a] text-sm font-normal leading-normal">Date</p>
+                <p class="text-[#111418] text-sm font-normal leading-normal">Saturday, July 20</p>
+              </div>
+              <div class="col-span-2 grid grid-cols-subgrid border-t border-t-[#dbe0e6] py-5">
+                <p class="text-[#60758a] text-sm font-normal leading-normal">Time</p>
+                <p class="text-[#111418] text-sm font-normal leading-normal">10:00 AM</p>
+              </div>
+              <div class="col-span-2 grid grid-cols-subgrid border-t border-t-[#dbe0e6] py-5">
+                <p class="text-[#60758a] text-sm font-normal leading-normal">Location</p>
+                <p class="text-[#111418] text-sm font-normal leading-normal">123 Maple Street, Anytown</p>
+              </div>
+              <div class="col-span-2 grid grid-cols-subgrid border-t border-t-[#dbe0e6] py-5">
+                <p class="text-[#60758a] text-sm font-normal leading-normal">Price</p>
+                <p class="text-[#111418] text-sm font-normal leading-normal">$150</p>
+              </div>
+            </div>
+            <div class="flex px-4 py-3">
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 flex-1 bg-[#0d80f2] text-white text-sm font-bold leading-normal tracking-[0.015em]"
+              >
+                <span class="truncate">Confirm Task</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
